@@ -4,6 +4,12 @@
 
 所属は囲い込みで示し、データ利用の矢印とは分ける。
 
+## 生成済みの図
+
+![規格に従って生成した図解](example.svg)
+
+[SVGを開く](example.svg) · [関係表を読む](example.table.md) · [Mermaidのソース](example.mmd)
+
 ## 原本と期待結果
 
 - [意味構造の原本](example.fig.json)

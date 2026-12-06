@@ -4,6 +4,12 @@
 
 双方向は双方からの作用を意味し、作用の強さが等しいことは意味しない。
 
+## 生成済みの図
+
+![規格に従って生成した図解](example.svg)
+
+[SVGを開く](example.svg) · [関係表を読む](example.table.md) · [Mermaidのソース](example.mmd)
+
 ## 原本と期待結果
 
 - [意味構造の原本](example.fig.yaml)

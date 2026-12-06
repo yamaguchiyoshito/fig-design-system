@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-labelledby="fig-tool-a-chronology-title fig-tool-a-chronology-desc">
+<title id="fig-tool-a-chronology-title">FIG.01 ツールA導入後の記録</title>
+<desc id="fig-tool-a-chronology-desc">左に9時のツールA導入、右に15時時点で作業が速くなったという記録を置く。下の線は左から右への時間的な前後関係だけを示し、配置の間隔は実時間に比例しない。ツールAが速度向上の原因かは未確認。根拠は依頼文の記録説明で、原記録は閲覧していない。</desc>
+<metadata>{&quot;spec_version&quot;: &quot;0.1.0&quot;, &quot;profile&quot;: &quot;default&quot;, &quot;pattern&quot;: &quot;timeline&quot;, &quot;renderer&quot;: &quot;manual-svg&quot;, &quot;source_digest&quot;: &quot;3145524b08f15ed99c6a6902cafa25a75a99fe36e36a81cd860cf8d7ac2804a9&quot;}</metadata>
+<rect width="800" height="500" fill="#FFFFFF"/>
+<g font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif">
+<text x="36" y="46" font-size="24" fill="#172B22" text-anchor="start" font-weight="700">FIG.01　ツールA導入後の記録</text>
+<text x="36" y="80" font-size="16" fill="#4C6257" text-anchor="start" font-weight="400">提供された記録の説明を、時刻の順に整理</text>
+<text x="190" y="133" font-size="18" fill="#172B22" text-anchor="middle" font-weight="700">9:00</text>
+<text x="610" y="133" font-size="18" fill="#172B22" text-anchor="middle" font-weight="700">15:00時点</text>
+<g id="fig-tool-a-chronology-tool-introduction">
+<ellipse cx="190" cy="200" rx="156" ry="55" fill="#F0F5F1" stroke="#52675C" stroke-width="1.5"/>
+<text x="190" y="186" font-size="16" fill="#4C6257" text-anchor="middle" font-weight="400">事象</text>
+<text x="190" y="219" font-size="18" fill="#172B22" text-anchor="middle" font-weight="700">ツールAを導入</text>
+</g>
+<g id="fig-tool-a-chronology-faster-work">
+<ellipse cx="610" cy="200" rx="156" ry="55" fill="#F0F5F1" stroke="#52675C" stroke-width="1.5"/>
+<text x="610" y="186" font-size="16" fill="#4C6257" text-anchor="middle" font-weight="400">事象</text>
+<text x="610" y="219" font-size="18" fill="#172B22" text-anchor="middle" font-weight="700">作業が速くなった</text>
+</g>
+<g id="fig-tool-a-chronology-earlier-record" fill="none" stroke="#52675C" stroke-width="1.5">
+<path d="M 190 255 V 299 M 610 255 V 299 M 190 294 H 610"/>
+</g>
+<text x="400" y="283" font-size="16" fill="#4C6257" text-anchor="middle" font-weight="400">記録上で先に起きた</text>
+<text x="400" y="328" font-size="16" fill="#4C6257" text-anchor="middle" font-weight="400">左から右へ時刻の順序（配置の間隔は非比例）</text>
+<text x="36" y="390" font-size="24" fill="#315C47" text-anchor="start" font-weight="700">原因は未確認</text>
+<text x="36" y="425" font-size="18" fill="#172B22" text-anchor="start" font-weight="400">ツールAが速くしたかは、この記録だけでは分かりません。</text>
+<text x="36" y="478" font-size="16" fill="#4C6257" text-anchor="start" font-weight="400">概念図・観測／記録｜根拠：依頼文 [S1]（原記録は未閲覧）</text>
+</g>
+</svg>

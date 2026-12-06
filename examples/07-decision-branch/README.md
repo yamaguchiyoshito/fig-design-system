@@ -4,6 +4,12 @@
 
 判断の基準を示してから、分岐条件を線に書く。
 
+## 生成済みの図
+
+![規格に従って生成した図解](example.svg)
+
+[SVGを開く](example.svg) · [関係表を読む](example.table.md) · [Mermaidのソース](example.mmd)
+
 ## 原本と期待結果
 
 - [意味構造の原本](example.fig.json)

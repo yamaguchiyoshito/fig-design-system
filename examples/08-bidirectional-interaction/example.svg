@@ -24,8 +24,8 @@
 <g id="fig-bidirectional-understanding-relation-mutual-check" class="edge">
 <title>author-&gt;reader</title>
 <path fill="none" stroke="#52675c" stroke-width="1.12" d="M106.67,-88.58C114.27,-90 122,-91.2 129.41,-92 267.72,-106.86 304.09,-106.86 442.41,-92 449.82,-91.2 457.55,-90 465.15,-88.58" />
-<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="105.66,-92.05 98.5,-86.98 107.04,-84.99" stroke-linejoin="round" stroke-linecap="round" /><polyline fill="none" stroke="#52675c" stroke-width="1.12" points="466.16,-92.05 473.32,-86.98 464.78,-84.99" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="285.91" y="-119.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">相互作用</text>
-<text text-anchor="middle" x="285.91" y="-106.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">意図と解釈を相互に確認</text>
+<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="105.66,-92.05 98.5,-86.98 107.04,-84.99" stroke-linejoin="round" stroke-linecap="round" /><polyline fill="none" stroke="#52675c" stroke-width="1.12" points="466.16,-92.05 473.32,-86.98 464.78,-84.99" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="285.91" y="-119.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="2.25" stroke-linejoin="round">相互作用</text>
+<text text-anchor="middle" x="285.91" y="-106.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="2.25" stroke-linejoin="round">意図と解釈を相互に確認</text>
 </g>
 
 <g id="fig-bidirectional-understanding-node-document" class="node">
@@ -40,15 +40,15 @@
 <g id="fig-bidirectional-understanding-relation-create-document" class="edge">
 <title>author-&gt;document</title>
 <path fill="none" stroke="#52675c" stroke-width="1.12" d="M99.34,-65.73C138.97,-58.1 194.95,-47.32 235.04,-39.6" />
-<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="235.92,-43.1 243.09,-38.05 234.56,-36.03" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="159.91" y="-75.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">生成</text>
-<text text-anchor="middle" x="159.91" y="-62.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">資料を作成</text>
+<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="235.92,-43.1 243.09,-38.05 234.56,-36.03" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="159.91" y="-75.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="2.25" stroke-linejoin="round">生成</text>
+<text text-anchor="middle" x="159.91" y="-62.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="2.25" stroke-linejoin="round">資料を作成</text>
 </g>
 
 <g id="fig-bidirectional-understanding-relation-read-document" class="edge">
 <title>document-&gt;reader</title>
 <path fill="none" stroke="#52675c" stroke-width="1.12" d="M328.42,-37.99C366.25,-45.28 422.45,-56.1 464.31,-64.16" />
-<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="463.68,-67.7 472.22,-65.68 465.05,-60.63" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="411.91" y="-75.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">入力</text>
-<text text-anchor="middle" x="411.91" y="-62.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">説明を提示</text>
+<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="463.68,-67.7 472.22,-65.68 465.05,-60.63" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="411.91" y="-75.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="2.25" stroke-linejoin="round">入力</text>
+<text text-anchor="middle" x="411.91" y="-62.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22" paint-order="stroke fill" stroke="#FFFFFF" stroke-width="2.25" stroke-linejoin="round">説明を提示</text>
 </g>
 </g>
 </g><text x="28" y="317.36" font-size="18" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="600" fill="#172B22"><tspan x="28" dy="0">双方向は双方からの作用を意味し、作用の強さが等しいことは意味しない。</tspan></text><text x="28" y="349.36" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">共同制作の教材モデル。図上の距離は関係の親密さや合意の強さを表さない。</tspan></text><text x="28" y="376.36" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">模式図。図の既定値：定義 / 検証対象外</tspan></text><text x="28" y="403.36" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：interacts の双方向記号を、賛成・同意・対等性の証拠として読まない。</tspan></text><text x="28" y="430.36" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：色は強調に使い、相互理解の確度を表す数値の代用にしない。</tspan></text></svg>

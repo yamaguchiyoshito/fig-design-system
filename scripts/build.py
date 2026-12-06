@@ -23,7 +23,7 @@ from figlib.render import GRAPH_PATTERNS
 
 REPO = "https://github.com/yamaguchiyoshito/fig-design-system"
 SOURCE_DIRS = ("spec", "patterns", "profiles", "tokens", "schema", "renderers", "examples", "docs", "adapters", "evaluations", "tests/fixtures")
-SOURCE_FILES = ("VERSION", "README.md", "AGENTS.md", "CLAUDE.md", "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "requirements.txt")
+SOURCE_FILES = ("VERSION", "README.md", "AGENTS.md", "CLAUDE.md", "CONTRIBUTING.md", "CHANGELOG.md", "LICENSE", "requirements.txt", "tests/test_fig.py", "tests/test_examples.py")
 
 
 def version() -> str:
@@ -199,7 +199,7 @@ def build_site() -> None:
     navigation = [("はじめる", ["README.md", "docs/getting-started.md", "docs/visual-dictionary.md", "AGENTS.md"]),
                   ("規格を読む", ["spec/semantic-grammar.md", "spec/epistemic-grammar.md", "spec/visual-grammar.md", "spec/conformance.md"]),
                   ("制作する", ["patterns/index.md", "examples/README.md", "adapters/README.md", "renderers/README.md"]),
-                  ("維持する", ["evaluations/README.md", "docs/governance.md", "CHANGELOG.md", "CONTRIBUTING.md"])]
+                  ("維持する", ["docs/verification.md", "evaluations/README.md", "docs/governance.md", "CHANGELOG.md", "CONTRIBUTING.md"])]
     search = []
     for path in pages:
         output = site / page_path(path)

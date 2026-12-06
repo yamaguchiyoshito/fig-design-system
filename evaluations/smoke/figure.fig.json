@@ -1,0 +1,57 @@
+{
+  "spec_version": "0.1.0",
+  "id": "tool-a-chronology",
+  "title": "ツールA導入後の記録",
+  "question": "ツールA導入と作業の速度向上について、記録から何が分かるか。",
+  "takeaway": "9時のツールA導入は15時時点の速度向上の記録より先だが、速度向上の原因は未確認である。",
+  "alt": "左に9時のツールA導入、右に15時時点で作業が速くなったという記録を置く。下の線は左から右への時間的な前後関係だけを示し、配置の間隔は実時間に比例しない。ツールAが速度向上の原因かは未確認。根拠は依頼文の記録説明で、原記録は閲覧していない。",
+  "caption": "9時にツールAを導入し、15時時点で作業が速くなったという記録があります。速度向上の原因は未確認です。",
+  "figure_number": 1,
+  "pattern": "timeline",
+  "representation": "conceptual",
+  "profile": "default",
+  "layout": {
+    "direction": "LR"
+  },
+  "epistemic": {
+    "claim": "observation",
+    "status": "supported",
+    "sources": [
+      "provided-record"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "tool-introduction",
+      "label": "9:00：ツールAを導入",
+      "kind": "event"
+    },
+    {
+      "id": "faster-work",
+      "label": "15:00時点：作業が速くなったという記録",
+      "kind": "event"
+    }
+  ],
+  "relations": [
+    {
+      "id": "earlier-record",
+      "source": "tool-introduction",
+      "target": "faster-work",
+      "type": "precedes",
+      "label": "記録上で先に起きた"
+    }
+  ],
+  "sources": [
+    {
+      "id": "provided-record",
+      "title": "S1：依頼文に記載された記録の説明",
+      "note": "依頼文：「朝9時にツールAを導入し、午後3時には作業が速くなったという記録があります。原因はまだ分かりません。」原記録は未閲覧。supportedは、この説明が図の記録内容を支持することを示し、記録の独立検証を意味しない。"
+    }
+  ],
+  "notes": [
+    "時間の前後関係だけを表す。因果関係は描いていない。速度向上の原因は未確認。",
+    "15時は速度向上が記録されている時点であり、速度が向上し始めた正確な時刻を示さない。",
+    "配置の間隔は実時間に比例しない。作業速度の変化量は与えられていない。",
+    "v0.1.0の付属グラフ描画はtimeline/precedes非対応のため、PAT-004の規則による手動SVGと、付属CLIの関係表を提供する。"
+  ]
+}

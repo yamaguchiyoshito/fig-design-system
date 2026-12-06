@@ -6,6 +6,8 @@ ChatGPT・Claude Code・Codex・GitHub Copilotなどから共通利用する、�
 
 **バージョン：0.1.0。** 初期公開版です。仕様・作例・検査・生成処理を同梱しています。モデルをまたいだ実測比較は [評価台帳](evaluations/README.md)で別管理します。
 
+[閲覧サイト](https://yamaguchiyoshito.github.io/fig-design-system/) · [バージョン別の配布物](https://github.com/yamaguchiyoshito/fig-design-system/releases) · [検証記録](docs/verification.md)
+
 ## 読む人・使うAIの入口
 
 | 目的 | 最初に開く文書 |

@@ -138,7 +138,7 @@ def _dot_source(data: dict, tokens: dict) -> str:
             lines.append("graph " + _attrs({"id": "group-" + group["id"], "label": "領域：" + group["label"],
                                            "color": color["line"], "style": "filled", "fillcolor": color["group_fill"],
                                            "penwidth": geometry["stroke_width"] * 0.75,
-                                           "margin": space["node_padding"] * 0.75}) + ";")
+                                           "margin": space["node_padding"] * 1.5}) + ";")
             add_nodes(group["id"])
             if not grouped_nodes.get(group["id"]) and not children.get(group["id"]):
                 lines.append(_dot_quote("__empty_" + group["id"]) + " " +
@@ -216,6 +216,39 @@ def _open_arrowheads(graph: ET.Element, data: dict) -> None:
             group.insert(index, ET.Element(_svg_tag("polyline"), attributes))
 
 
+def _protect_graph_labels(graph: ET.Element, tokens: dict) -> None:
+    """Keep edges and cluster boundaries from drawing through readable labels."""
+    colors = tokens["colors"]
+    halo = str(tokens["geometry"]["stroke_width"] * 1.5)
+    for group in graph.iter():
+        if group.attrib.get("class") not in {"edge", "cluster"}:
+            continue
+        background = colors["group_fill"] if group.attrib.get("class") == "cluster" else colors["background"]
+        for text in group.findall(_svg_tag("text")):
+            text.attrib.update({"paint-order": "stroke fill", "stroke": background,
+                                "stroke-width": halo, "stroke-linejoin": "round"})
+    # Graphviz draws cluster titles before the incoming edges. Retain each cluster
+    # ID/title/text together, but put its opaque boundary behind and its text last.
+    for container in graph.iter():
+        if container.attrib.get("class") != "graph":
+            continue
+        labels = []
+        for group in list(container):
+            if group.attrib.get("class") != "cluster":
+                continue
+            boundary = ET.Element(_svg_tag("g"), {"class": "cluster-boundary", "aria-hidden": "true"})
+            for child in list(group):
+                if child.tag not in {_svg_tag("title"), _svg_tag("text")}:
+                    group.remove(child)
+                    boundary.append(child)
+            position = list(container).index(group)
+            container.insert(position, boundary)
+            container.remove(group)
+            labels.append(group)
+        for group in labels:
+            container.append(group)
+
+
 def render_svg(data: dict, tokens_path: str | Path | None = None, profile: str | None = None) -> str:
     """Render graph patterns with Graphviz; preserve explicit semantics in text."""
     _require_graph(data)
@@ -236,6 +269,7 @@ def render_svg(data: dict, tokens_path: str | Path | None = None, profile: str |
     except (ET.ParseError, KeyError, ValueError) as exc:
         raise FigureError(f"V-REN-003: Graphviz produced invalid SVG: {exc}") from exc
     _open_arrowheads(graph, data)
+    _protect_graph_labels(graph, tokens)
     prefix = "fig-" + data["id"] + "-"
     _namespace_ids(graph, prefix)
     scale = 4 / 3  # Graphviz SVG coordinates are pt; our outer coordinate space is CSS px.
