@@ -37,6 +37,8 @@ def main() -> int:
                     raise ValueError("Unsafe archive member")
             archive.extractall(work)
         skill = work / "fig-create"
+        if list(skill.rglob("SKILL.md")) != [skill / "SKILL.md"]:
+            raise ValueError("A portable skill must contain exactly one SKILL.md")
         system = skill / "references/system"
         inner = json.loads((skill / "references/manifest.json").read_text())
         if inner["source_digest"] != manifest["source_digest"]:

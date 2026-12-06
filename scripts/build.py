@@ -109,15 +109,40 @@ def build_bundle() -> None:
     shutil.copytree(ROOT / "skills/fig-create/agents", skill / "agents")
     system = skill / "references/system"
     files = source_files()
-    for path in files:
+    # An installable skill contains one SKILL.md. Keep only operational references;
+    # human guidance, repository maintenance and evaluation infrastructure stay upstream.
+    skill_dirs = {"spec", "patterns", "profiles", "tokens", "schema", "renderers", "examples"}
+    skill_files = [p for p in files if p.relative_to(ROOT).parts[0] in skill_dirs
+                   or p.relative_to(ROOT).as_posix() in {"VERSION", "LICENSE", "requirements.txt"}]
+    included = set(skill_files)
+
+    def portable_links(text: str, source: Path) -> str:
+        def replace(match: re.Match) -> str:
+            target = match.group(2)
+            parts = urlsplit(target)
+            if parts.scheme or not parts.path:
+                return match.group(0)
+            actual = (source.parent / unquote(parts.path)).resolve()
+            if actual.is_dir():
+                actual = actual / ("README.md" if (actual / "README.md").exists() else "index.md")
+            if actual in included or not actual.is_relative_to(ROOT):
+                return match.group(0)
+            url = f"{REPO}/blob/v{version()}/{actual.relative_to(ROOT).as_posix()}"
+            if parts.fragment:
+                url += "#" + parts.fragment
+            return f"{match.group(1)}({url})"
+        return re.sub(r"(!?\[[^\]]*\])\(([^\s)]+)\)", replace, text)
+
+    for path in skill_files:
         destination = system / path.relative_to(ROOT)
         destination.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(path, destination)
+        if path.suffix == ".md":
+            write(destination, portable_links(path.read_text(), path))
+        else:
+            shutil.copy2(path, destination)
     for path in (ROOT / "figlib").glob("*.py"):
         write(system / "figlib" / path.name, path.read_text())
     write(system / "scripts/fig.py", (ROOT / "scripts/fig.py").read_text())
-    # Keep source entry links resolvable inside the archived reference tree.
-    write(system / "skills/fig-create/SKILL.md", (ROOT / "skills/fig-create/SKILL.md").read_text())
     wrapper = '''#!/usr/bin/env python3
 """Run the bundled FIG CLI without relying on its original repository."""
 import runpy
@@ -126,14 +151,16 @@ runpy.run_path(str(Path(__file__).resolve().parents[1] / "references/system/scri
 '''
     write(skill / "scripts/fig.py", wrapper)
     shutil.copy2(ROOT / "LICENSE", skill / "LICENSE")
-    records = {p.relative_to(ROOT).as_posix(): _hash(p) for p in files}
-    records["skills/fig-create/SKILL.md"] = _hash(ROOT / "skills/fig-create/SKILL.md")
+    source_records = {p.relative_to(ROOT).as_posix(): _hash(p) for p in skill_files}
+    source_records["skills/fig-create/SKILL.md"] = _hash(ROOT / "skills/fig-create/SKILL.md")
     for path in sorted((ROOT / "figlib").glob("*.py")):
-        records[path.relative_to(ROOT).as_posix()] = _hash(path)
-    records["scripts/fig.py"] = _hash(ROOT / "scripts/fig.py")
+        source_records[path.relative_to(ROOT).as_posix()] = _hash(path)
+    source_records["scripts/fig.py"] = _hash(ROOT / "scripts/fig.py")
+    records = {p.relative_to(system).as_posix(): _hash(p) for p in sorted(system.rglob("*")) if p.is_file()}
     manifest = {"spec_version": version(), "canonical_repository": REPO, "ref": "v" + version(),
-                "source_digest": hashlib.sha256(json.dumps(records, sort_keys=True).encode()).hexdigest(),
-                "files": records, "notice": "Snapshot. URLs are references; no automatic synchronization."}
+                "source_digest": hashlib.sha256(json.dumps(source_records, sort_keys=True).encode()).hexdigest(),
+                "files": records, "source_files": source_records,
+                "notice": "Operational snapshot. Links to excluded human/maintenance documents use tagged upstream URLs. No automatic synchronization."}
     write(skill / "references/manifest.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
 
     order = [ROOT / "AGENTS.md"] + [ROOT / "spec" / name for name in (
