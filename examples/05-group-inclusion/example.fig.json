@@ -1,0 +1,78 @@
+{
+  "spec_version": "0.1.0",
+  "id": "group-inclusion",
+  "title": "所属と包含を面で示す",
+  "question": "要素がどの集合に属し、集合が何を含むか。",
+  "takeaway": "所属は囲い込みで示し、データ利用の矢印とは分ける。",
+  "alt": "情報基盤の内側に記録群と分析領域がある。記録群には観測メモと集計表が属し、それらを分析領域の解釈作業が入力として使う。",
+  "caption": "架空の情報基盤の構造。領域の面積・位置・距離は規模や重要度を表さない。",
+  "figure_number": 5,
+  "pattern": "hierarchy",
+  "representation": "conceptual",
+  "profile": "default",
+  "layout": {
+    "direction": "TB"
+  },
+  "epistemic": {
+    "claim": "definition",
+    "status": "not_applicable",
+    "sources": []
+  },
+  "nodes": [
+    {
+      "id": "notes",
+      "label": "観測メモ",
+      "kind": "artifact",
+      "group": "records"
+    },
+    {
+      "id": "summary",
+      "label": "集計表",
+      "kind": "artifact",
+      "group": "records"
+    },
+    {
+      "id": "interpret",
+      "label": "記録を解釈する",
+      "kind": "activity",
+      "group": "analysis"
+    }
+  ],
+  "relations": [
+    {
+      "id": "notes-input",
+      "source": "notes",
+      "target": "interpret",
+      "type": "input",
+      "label": "記録を入力"
+    },
+    {
+      "id": "summary-input",
+      "source": "summary",
+      "target": "interpret",
+      "type": "input",
+      "label": "集計結果を入力"
+    }
+  ],
+  "sources": [],
+  "groups": [
+    {
+      "id": "system",
+      "label": "情報基盤"
+    },
+    {
+      "id": "records",
+      "label": "記録群",
+      "parent": "system"
+    },
+    {
+      "id": "analysis",
+      "label": "分析領域",
+      "parent": "system"
+    }
+  ],
+  "notes": [
+    "親集合の包含は groups.parent で定義し、包含を原因の矢印に置換しない。",
+    "情報基盤の境界は分類の境界であり、物理的なネットワーク境界を意味しない。"
+  ]
+}

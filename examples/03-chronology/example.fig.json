@@ -1,0 +1,60 @@
+{
+  "spec_version": "0.1.0",
+  "id": "chronology-only",
+  "title": "前後関係だけが分かる記録",
+  "question": "出来事の順序だけが分かるときに、何を主張できるか。",
+  "takeaway": "前に起きたことから、後の出来事の原因を確定しない。",
+  "alt": "架空年1の試作開始、架空年2の基盤整備、架空年3の運用開始という前後関係だけを記録する。",
+  "caption": "架空の記録における前後関係。経過時間の長さや因果関係を表す図ではない。",
+  "figure_number": 3,
+  "pattern": "timeline",
+  "representation": "conceptual",
+  "profile": "default",
+  "layout": {
+    "direction": "LR"
+  },
+  "epistemic": {
+    "claim": "definition",
+    "status": "not_applicable",
+    "sources": []
+  },
+  "nodes": [
+    {
+      "id": "prototype",
+      "label": "試作開始（架空年1）",
+      "kind": "event"
+    },
+    {
+      "id": "platform",
+      "label": "基盤整備（架空年2）",
+      "kind": "event"
+    },
+    {
+      "id": "operation",
+      "label": "運用開始（架空年3）",
+      "kind": "event"
+    }
+  ],
+  "relations": [
+    {
+      "id": "before-platform",
+      "source": "prototype",
+      "target": "platform",
+      "type": "precedes",
+      "label": "記録上で先に起きた"
+    },
+    {
+      "id": "before-operation",
+      "source": "platform",
+      "target": "operation",
+      "type": "precedes",
+      "label": "記録上で先に起きた"
+    }
+  ],
+  "sources": [],
+  "notes": [
+    "v0.1 のグラフ描画は時間軸を実装していないため、SVG と Mermaid の生成は明示的に拒否する。",
+    "関係表で同じ内容を提示するか、時間軸のパターン規則に従って別途作図する。",
+    "要素を等間隔に並べても、期間が等しいことを意味しない。"
+  ]
+}

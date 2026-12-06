@@ -1,0 +1,47 @@
+spec_version: 0.1.0
+id: bidirectional-understanding
+title: 相互作用の方向を明示する
+question: 一方的な伝達と、互いに確認する行為をどう区別するか。
+takeaway: 双方向は双方からの作用を意味し、作用の強さが等しいことは意味しない。
+alt: 作成者は説明資料を作り、確認者はその資料を読む。作成者と確認者は、互いに意図と解釈を確認する。
+caption: 共同制作の教材モデル。図上の距離は関係の親密さや合意の強さを表さない。
+figure_number: 8
+pattern: network
+representation: conceptual
+profile: vivia
+layout:
+  direction: LR
+epistemic:
+  claim: definition
+  status: not_applicable
+  sources: []
+nodes:
+- id: author
+  label: 作成者
+  kind: entity
+- id: reader
+  label: 確認者
+  kind: entity
+- id: document
+  label: 説明資料
+  kind: artifact
+relations:
+- id: create-document
+  source: author
+  target: document
+  type: produces
+  label: 資料を作成
+- id: read-document
+  source: document
+  target: reader
+  type: input
+  label: 説明を提示
+- id: mutual-check
+  source: author
+  target: reader
+  type: interacts
+  label: 意図と解釈を相互に確認
+sources: []
+notes:
+- interacts の双方向記号を、賛成・同意・対等性の証拠として読まない。
+- 色は強調に使い、相互理解の確度を表す数値の代用にしない。

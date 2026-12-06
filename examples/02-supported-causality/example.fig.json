@@ -1,0 +1,67 @@
+{
+  "spec_version": "0.1.0",
+  "id": "supported-causality",
+  "title": "条件を固定した模型内の因果",
+  "question": "根拠のある因果の主張を、何と一緒に表示するか。",
+  "takeaway": "因果を主張する線には、作用の内容と参照した根拠を対応させる。",
+  "alt": "正常な電源と回路という固定条件の下でスイッチを閉じると、模型のランプが点灯する。",
+  "caption": "架空の理想化実験。supported は教材の入力条件との対応であり、現実の実験結果の検証済みを意味しない。",
+  "figure_number": 2,
+  "pattern": "causality",
+  "representation": "conceptual",
+  "profile": "default",
+  "layout": {
+    "direction": "LR"
+  },
+  "epistemic": {
+    "claim": "observation",
+    "status": "supported",
+    "sources": [
+      "model-log"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "conditions",
+      "label": "正常な電源・回路という固定条件",
+      "kind": "concept"
+    },
+    {
+      "id": "switch",
+      "label": "スイッチを閉じる",
+      "kind": "activity"
+    },
+    {
+      "id": "light",
+      "label": "ランプが点灯する",
+      "kind": "event"
+    }
+  ],
+  "relations": [
+    {
+      "id": "condition-support",
+      "source": "conditions",
+      "target": "light",
+      "type": "enables",
+      "label": "点灯を可能にする"
+    },
+    {
+      "id": "switch-cause",
+      "source": "switch",
+      "target": "light",
+      "type": "causes",
+      "label": "固定条件の下で点灯を生じさせる"
+    }
+  ],
+  "sources": [
+    {
+      "id": "model-log",
+      "title": "教材用の理想化実験の定義",
+      "note": "実在の実験報告ではない。他条件を固定し、回路の閉鎖だけを操作すると点灯が生じる模型を教材の前提として定義した。"
+    }
+  ],
+  "notes": [
+    "この入力の事実性は教材の設定内に限る。実務で同じ supported を付けるには、実際の根拠資料を登録する。",
+    "この図だけから、すべての電気回路で同じ結果が生じるとは一般化しない。"
+  ]
+}

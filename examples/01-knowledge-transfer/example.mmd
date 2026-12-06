@@ -1,0 +1,17 @@
+%% FIG-IR 0.1.0: semantic fallback; shapes, colors and arrowhead styles differ from the SVG profile.
+%% Types and epistemic states are preserved explicitly in labels.
+flowchart TB
+  subgraph g_mathematical_domain["領域：数理の領域"]
+    n_theory["概念 / 接続関係の理論モデル"]
+    n_algorithm["概念 / 経路を探索する手順"]
+  end
+  subgraph g_mobility_domain["領域：移動の領域"]
+    n_road_model["概念 / 道路の接続モデル"]
+    n_planning["活動 / 経路を計画する"]
+  end
+  n_theory -->|"成立条件 / 理論的な前提を提供"| n_algorithm
+  n_algorithm -->|"転用 / 解法を転用"| n_planning
+  n_road_model -->|"入力 / 探索対象を入力"| n_planning
+  fig_note["注記：異なる領域への解法の転用 / 問い：ある領域の解法を別の領域の活動にどう使うか。 / 理論的な前提・入力・転用は、それぞれ異なる関係である。 / 模式図 / 図の既定値：定義 / 検証対象外 / 領域を横断する知識の利用を示す教材モデル。発明史や直接的な歴史因果は示さない。 / 図形と矢じりは簡略表現。種類はラベルで読む。"]
+  extra_note_0["注：領域の囲い込みは所属を表す。囲いの面積は領域の規模を表さない。"]
+  extra_note_1["注：依存の矢印は前提から、その前提で可能になる対象へ向く。"]

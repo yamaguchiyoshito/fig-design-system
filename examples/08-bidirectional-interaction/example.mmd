@@ -1,0 +1,12 @@
+%% FIG-IR 0.1.0: semantic fallback; shapes, colors and arrowhead styles differ from the SVG profile.
+%% Types and epistemic states are preserved explicitly in labels.
+flowchart LR
+  n_author["個体 / 作成者"]
+  n_reader["個体 / 確認者"]
+  n_document["成果物 / 説明資料"]
+  n_author -->|"生成 / 資料を作成"| n_document
+  n_document -->|"入力 / 説明を提示"| n_reader
+  n_author <-->|"相互作用 / 意図と解釈を相互に確認"| n_reader
+  fig_note["注記：相互作用の方向を明示する / 問い：一方的な伝達と、互いに確認する行為をどう区別するか。 / 双方向は双方からの作用を意味し、作用の強さが等しいことは意味しない。 / 模式図 / 図の既定値：定義 / 検証対象外 / 共同制作の教材モデル。図上の距離は関係の親密さや合意の強さを表さない。 / 図形と矢じりは簡略表現。種類はラベルで読む。"]
+  extra_note_0["注：interacts の双方向記号を、賛成・同意・対等性の証拠として読まない。"]
+  extra_note_1["注：色は強調に使い、相互理解の確度を表す数値の代用にしない。"]

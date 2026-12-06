@@ -1,0 +1,11 @@
+%% FIG-IR 0.1.0: semantic fallback; shapes, colors and arrowhead styles differ from the SVG profile.
+%% Types and epistemic states are preserved explicitly in labels.
+flowchart LR
+  n_distribution["事象 / 説明資料を配布した"]
+  n_fewer_questions["事象 / 質問件数が減った"]
+  n_distribution -->|"因果 / 理解が進み減少した可能性（仮説） / ［仮説 / 未確認］"| n_fewer_questions
+  fig_note["注記：観測された出来事と仮説の関係 / 問い：出来事が記録されていても、その間の因果まで確認できるか。 / ノードの根拠と、関係線の根拠を独立して扱う。 / 模式図 / 図の既定値：観測・記録 / 根拠あり / 出典 fictional-diary / 出来事は教材の記録内で確認され、因果の線は仮説・未確認。実在の調査結果ではない。 / 図形と矢じりは簡略表現。種類はラベルで読む。"]
+  source_note_0["出典 fictional-diary：架空のチーム記録 / 教材の入力として「資料を配布した」「その後の質問件数が減った」の二点だけを定義。人数、件数、期間、対照群は設定していない。"]
+  extra_note_0["注：質問の減少には作業量の減少など別の説明もあり得る。図はそれらを排除していない。"]
+  extra_note_1["注：関係線の epistemic を上書きした場合、図全体の sources は自動では継承しない。"]
+  extra_note_2["注：根拠があるノード同士を結んでも、関係の根拠が自動的に得られるわけではない。"]

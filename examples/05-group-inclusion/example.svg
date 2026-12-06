@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-group-inclusion-title fig-group-inclusion-desc" data-fig-id="group-inclusion" data-spec-version="0.1.0" data-profile="default" width="720" preserveAspectRatio="xMinYMin meet" height="763" viewBox="0 0 720 763"><title id="fig-group-inclusion-title">所属と包含を面で示す</title><desc id="fig-group-inclusion-desc">情報基盤の内側に記録群と分析領域がある。記録群には観測メモと集計表が属し、それらを分析領域の解釈作業が入力として使う。
+所属は囲い込みで示し、データ利用の矢印とは分ける。
+図の既定値：定義 / 検証対象外
+観測メモ — 入力：記録を入力 — 記録を解釈する。定義 / 検証対象外
+集計表 — 入力：集計結果を入力 — 記録を解釈する。定義 / 検証対象外</desc><rect width="100%" height="100%" fill="#FFFFFF" aria-hidden="true" /><text x="28" y="36.0" font-size="24" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="600" fill="#172B22"><tspan x="28" dy="0">FIG.05 — 所属と包含を面で示す</tspan></text><text x="28" y="76.0" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">問い：要素がどの集合に属し、集合が何を含むか。</tspan></text><g transform="translate(186.99,112.00) scale(1.3333333333333333)"><g id="fig-group-inclusion-graph0" class="graph" transform="scale(1 1) rotate(0) translate(5.76 326.76)">
+<title>figure</title>
+<g id="fig-group-inclusion-group-system" class="cluster">
+<title>cluster_system</title>
+<polygon fill="#f8faf8" stroke="#52675c" stroke-width="1.12" points="8,-8 8,-313 240,-313 240,-8 8,-8" />
+<text text-anchor="middle" x="124" y="-299.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">領域：情報基盤</text>
+</g>
+<g id="fig-group-inclusion-group-records" class="cluster">
+<title>cluster_records</title>
+<polygon fill="#f8faf8" stroke="#52675c" stroke-width="1.12" points="21,-174 21,-279 227,-279 227,-174 21,-174" />
+<text text-anchor="middle" x="124" y="-265.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">領域：記録群</text>
+</g>
+<g id="fig-group-inclusion-group-analysis" class="cluster">
+<title>cluster_analysis</title>
+<polygon fill="#f8faf8" stroke="#52675c" stroke-width="1.12" points="44,-21 44,-126 194,-126 194,-21 44,-21" />
+<text text-anchor="middle" x="119" y="-112.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">領域：分析領域</text>
+</g>
+
+<g id="fig-group-inclusion-node-notes" class="node">
+<title>notes</title>
+<polygon fill="#f0f5f1" stroke="#315c47" stroke-width="1.12" points="111.5,-245 34.5,-245 34.5,-187 117.5,-187 117.5,-239 111.5,-245" />
+<polyline fill="none" stroke="#315c47" stroke-width="1.12" points="111.5,-245 111.5,-239 " />
+<polyline fill="none" stroke="#315c47" stroke-width="1.12" points="117.5,-239 111.5,-239 " />
+<text text-anchor="middle" x="76" y="-220.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">成果物</text>
+<text text-anchor="middle" x="76" y="-205.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">観測メモ</text>
+</g>
+
+<g id="fig-group-inclusion-node-interpret" class="node">
+<title>interpret</title>
+<path fill="#f0f5f1" stroke="#315c47" stroke-width="1.12" d="M168.5,-92C168.5,-92 69.5,-92 69.5,-92 63.5,-92 57.5,-86 57.5,-80 57.5,-80 57.5,-46 57.5,-46 57.5,-40 63.5,-34 69.5,-34 69.5,-34 168.5,-34 168.5,-34 174.5,-34 180.5,-40 180.5,-46 180.5,-46 180.5,-80 180.5,-80 180.5,-86 174.5,-92 168.5,-92" />
+<text text-anchor="middle" x="119" y="-67.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">活動</text>
+<text text-anchor="middle" x="119" y="-52.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">記録を解釈する</text>
+</g>
+
+<g id="fig-group-inclusion-relation-notes-input" class="edge">
+<title>notes-&gt;interpret</title>
+<path fill="none" stroke="#52675c" stroke-width="1.12" d="M56.07,-186.93C47.43,-171.19 40.76,-151.29 48,-134 53.69,-120.39 63.46,-108.09 73.97,-97.72" />
+<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="71.56,-95.04 79.86,-92.17 76.5,-100.28" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="78.5" y="-150.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">入力</text>
+<text text-anchor="middle" x="78.5" y="-137.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">記録を入力</text>
+</g>
+
+<g id="fig-group-inclusion-node-summary" class="node">
+<title>summary</title>
+<polygon fill="#f0f5f1" stroke="#315c47" stroke-width="1.12" points="207.5,-245 144.5,-245 144.5,-187 213.5,-187 213.5,-239 207.5,-245" />
+<polyline fill="none" stroke="#315c47" stroke-width="1.12" points="207.5,-245 207.5,-239 " />
+<polyline fill="none" stroke="#315c47" stroke-width="1.12" points="213.5,-239 207.5,-239 " />
+<text text-anchor="middle" x="179" y="-220.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">成果物</text>
+<text text-anchor="middle" x="179" y="-205.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">集計表</text>
+</g>
+
+<g id="fig-group-inclusion-relation-summary-input" class="edge">
+<title>summary-&gt;interpret</title>
+<path fill="none" stroke="#52675c" stroke-width="1.12" d="M167.86,-186.95C158.08,-162.34 143.81,-126.43 133.21,-99.76" />
+<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="129.8,-100.92 130.19,-92.15 136.49,-98.26" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="198.5" y="-150.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">入力</text>
+<text text-anchor="middle" x="198.5" y="-137.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">集計結果を入力</text>
+</g>
+</g>
+</g><text x="28" y="573.3599999999999" font-size="18" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="600" fill="#172B22"><tspan x="28" dy="0">所属は囲い込みで示し、データ利用の矢印とは分ける。</tspan></text><text x="28" y="605.3599999999999" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">架空の情報基盤の構造。領域の面積・位置・距離は規模や重要度を表さない。</tspan></text><text x="28" y="632.3599999999999" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">模式図。図の既定値：定義 / 検証対象外</tspan></text><text x="28" y="659.3599999999999" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：親集合の包含は groups.parent で定義し、包含を原因の矢印に置換しない。</tspan></text><text x="28" y="686.3599999999999" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：情報基盤の境界は分類の境界であり、物理的なネットワーク境界を意味しな</tspan><tspan x="28" dy="24.0">い。</tspan></text></svg>

@@ -1,0 +1,303 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://yamaguchiyoshito.github.io/fig-design-system/schema/fig.schema.json",
+  "title": "FIG-IR 0.1.0",
+  "description": "図の意味構造。数値チャートや計量的な時間軸のスキーマではない。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "spec_version",
+    "id",
+    "title",
+    "question",
+    "takeaway",
+    "alt",
+    "caption",
+    "pattern",
+    "representation",
+    "profile",
+    "layout",
+    "epistemic",
+    "nodes",
+    "relations",
+    "sources"
+  ],
+  "properties": {
+    "spec_version": {
+      "const": "0.1.0"
+    },
+    "id": {
+      "$ref": "#/$defs/id"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "takeaway": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "alt": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "caption": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "figure_number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "pattern": {
+      "enum": [
+        "structure",
+        "causality",
+        "dependency",
+        "timeline",
+        "comparison",
+        "network",
+        "hierarchy",
+        "cycle",
+        "matrix",
+        "transformation"
+      ]
+    },
+    "representation": {
+      "enum": [
+        "conceptual",
+        "measured",
+        "simulation"
+      ]
+    },
+    "profile": {
+      "enum": [
+        "default",
+        "editorial",
+        "presentation",
+        "vivia",
+        "inline-chat"
+      ]
+    },
+    "layout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "direction"
+      ],
+      "properties": {
+        "direction": {
+          "enum": [
+            "LR",
+            "TB"
+          ]
+        }
+      }
+    },
+    "epistemic": {
+      "$ref": "#/$defs/epistemic"
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label",
+          "kind"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "kind": {
+            "enum": [
+              "entity",
+              "event",
+              "concept",
+              "activity",
+              "decision",
+              "artifact"
+            ]
+          },
+          "group": {
+            "$ref": "#/$defs/id"
+          },
+          "epistemic": {
+            "$ref": "#/$defs/epistemic"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source",
+          "target",
+          "type",
+          "label"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "source": {
+            "$ref": "#/$defs/id"
+          },
+          "target": {
+            "$ref": "#/$defs/id"
+          },
+          "type": {
+            "enum": [
+              "association",
+              "causes",
+              "enables",
+              "derives",
+              "transfers",
+              "interacts",
+              "precedes",
+              "input",
+              "produces"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "epistemic": {
+            "$ref": "#/$defs/epistemic"
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "label"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "parent": {
+            "$ref": "#/$defs/id"
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/id"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://[^\\s]+$",
+            "format": "uri"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      },
+      "minItems": 0
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "minItems": 0
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*$",
+      "maxLength": 100
+    },
+    "epistemic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claim",
+        "status",
+        "sources"
+      ],
+      "properties": {
+        "claim": {
+          "enum": [
+            "observation",
+            "inference",
+            "hypothesis",
+            "definition"
+          ]
+        },
+        "status": {
+          "enum": [
+            "supported",
+            "contested",
+            "unverified",
+            "not_applicable"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

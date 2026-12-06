@@ -1,0 +1,85 @@
+{
+  "spec_version": "0.1.0",
+  "id": "knowledge-transfer",
+  "title": "異なる領域への解法の転用",
+  "question": "ある領域の解法を別の領域の活動にどう使うか。",
+  "takeaway": "理論的な前提・入力・転用は、それぞれ異なる関係である。",
+  "alt": "数理領域の理論モデルが探索手順を支え、その探索手順と移動領域の経路モデルを経路計画へ入力する。",
+  "caption": "領域を横断する知識の利用を示す教材モデル。発明史や直接的な歴史因果は示さない。",
+  "figure_number": 1,
+  "pattern": "dependency",
+  "representation": "conceptual",
+  "profile": "editorial",
+  "layout": {
+    "direction": "TB"
+  },
+  "epistemic": {
+    "claim": "definition",
+    "status": "not_applicable",
+    "sources": []
+  },
+  "nodes": [
+    {
+      "id": "theory",
+      "label": "接続関係の理論モデル",
+      "kind": "concept",
+      "group": "mathematical-domain"
+    },
+    {
+      "id": "algorithm",
+      "label": "経路を探索する手順",
+      "kind": "concept",
+      "group": "mathematical-domain"
+    },
+    {
+      "id": "road-model",
+      "label": "道路の接続モデル",
+      "kind": "concept",
+      "group": "mobility-domain"
+    },
+    {
+      "id": "planning",
+      "label": "経路を計画する",
+      "kind": "activity",
+      "group": "mobility-domain"
+    }
+  ],
+  "relations": [
+    {
+      "id": "theory-support",
+      "source": "theory",
+      "target": "algorithm",
+      "type": "enables",
+      "label": "理論的な前提を提供"
+    },
+    {
+      "id": "method-transfer",
+      "source": "algorithm",
+      "target": "planning",
+      "type": "transfers",
+      "label": "解法を転用"
+    },
+    {
+      "id": "model-input",
+      "source": "road-model",
+      "target": "planning",
+      "type": "input",
+      "label": "探索対象を入力"
+    }
+  ],
+  "sources": [],
+  "groups": [
+    {
+      "id": "mathematical-domain",
+      "label": "数理の領域"
+    },
+    {
+      "id": "mobility-domain",
+      "label": "移動の領域"
+    }
+  ],
+  "notes": [
+    "領域の囲い込みは所属を表す。囲いの面積は領域の規模を表さない。",
+    "依存の矢印は前提から、その前提で可能になる対象へ向く。"
+  ]
+}

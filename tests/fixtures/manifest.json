@@ -1,0 +1,232 @@
+{
+  "version": "0.1.0",
+  "path_base": "repository-root",
+  "purpose": "構文・参照・認識状態・未対応描画の失敗を再現する。事実検証のテストではない。",
+  "cases": [
+    {
+      "id": "duplicate-node-id",
+      "input": "tests/fixtures/duplicate-node-id.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-ID-001"
+      ],
+      "rationale": "同じ集合内のノードIDを重複させる。"
+    },
+    {
+      "id": "dangling-node-reference",
+      "input": "tests/fixtures/dangling-node-reference.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-REF-001"
+      ],
+      "rationale": "存在しないノードへ関係を接続する。"
+    },
+    {
+      "id": "dangling-source-reference",
+      "input": "tests/fixtures/dangling-source-reference.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-EPI-002"
+      ],
+      "rationale": "未登録の出典IDを参照する。"
+    },
+    {
+      "id": "missing-evidence-source",
+      "input": "tests/fixtures/missing-evidence-source.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-EPI-001"
+      ],
+      "rationale": "supported を根拠資料なしで使用する。"
+    },
+    {
+      "id": "unverified-causal-inference",
+      "input": "tests/fixtures/unverified-causal-inference.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-EPI-004"
+      ],
+      "rationale": "未確認の因果を仮説と明記せず、確定した原因として扱う。"
+    },
+    {
+      "id": "cyclic-group-parent",
+      "input": "tests/fixtures/cyclic-group-parent.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-SEM-004"
+      ],
+      "rationale": "包含の親参照が循環する。"
+    },
+    {
+      "id": "dangling-group-reference",
+      "input": "tests/fixtures/dangling-group-reference.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-REF-002"
+      ],
+      "rationale": "未登録の集合にノードを所属させる。"
+    },
+    {
+      "id": "unknown-quantitative-property",
+      "input": "tests/fixtures/unknown-quantitative-property.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-SCH-001"
+      ],
+      "rationale": "v0.1で定義していない量を、ノードの大きさに持ち込む。"
+    },
+    {
+      "id": "missing-relation-label",
+      "input": "tests/fixtures/missing-relation-label.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-SCH-001"
+      ],
+      "rationale": "線の意味を説明するラベルを欠落させる。"
+    },
+    {
+      "id": "unsupported-spec-version",
+      "input": "tests/fixtures/unsupported-spec-version.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-SCH-001"
+      ],
+      "rationale": "サポートしていない版を混在させる。"
+    },
+    {
+      "id": "duplicate-json-key",
+      "input": "tests/fixtures/duplicate-json-key.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-PARSE-001"
+      ],
+      "rationale": "JSONの同名キーを後勝ちで受理しない。"
+    },
+    {
+      "id": "non-finite-number",
+      "input": "tests/fixtures/non-finite-number.json",
+      "validation": "fail",
+      "expected_codes": [
+        "V-PARSE-001"
+      ],
+      "rationale": "JSON規格外のNaNを受理しない。"
+    },
+    {
+      "id": "duplicate-yaml-key",
+      "input": "tests/fixtures/duplicate-yaml-key.yaml",
+      "validation": "fail",
+      "expected_codes": [
+        "V-PARSE-001"
+      ],
+      "rationale": "YAMLの同名キーを後勝ちで受理しない。"
+    },
+    {
+      "id": "malformed-yaml",
+      "input": "tests/fixtures/malformed-yaml.yaml",
+      "validation": "fail",
+      "expected_codes": [
+        "V-PARSE-001"
+      ],
+      "rationale": "閉じていないYAML構造を拒否する。"
+    },
+    {
+      "id": "knowledge-transfer",
+      "input": "examples/01-knowledge-transfer/example.fig.json",
+      "validation": "pass",
+      "rendering": {
+        "svg": "pass",
+        "mermaid": "pass",
+        "table": "pass"
+      },
+      "rationale": "教材の正例。"
+    },
+    {
+      "id": "supported-causality",
+      "input": "examples/02-supported-causality/example.fig.json",
+      "validation": "pass",
+      "rendering": {
+        "svg": "pass",
+        "mermaid": "pass",
+        "table": "pass"
+      },
+      "rationale": "教材の正例。"
+    },
+    {
+      "id": "chronology-only",
+      "input": "examples/03-chronology/example.fig.json",
+      "validation": "pass",
+      "rendering": {
+        "svg": "fail",
+        "mermaid": "fail",
+        "table": "pass"
+      },
+      "rationale": "入力は有効だが時間軸描画は未実装。描画失敗時は V-REN-001 を期待する。"
+    },
+    {
+      "id": "hypothesis-between-observations",
+      "input": "examples/04-hypothesis-link/example.fig.json",
+      "validation": "pass",
+      "rendering": {
+        "svg": "pass",
+        "mermaid": "pass",
+        "table": "pass"
+      },
+      "rationale": "教材の正例。"
+    },
+    {
+      "id": "group-inclusion",
+      "input": "examples/05-group-inclusion/example.fig.json",
+      "validation": "pass",
+      "rendering": {
+        "svg": "pass",
+        "mermaid": "pass",
+        "table": "pass"
+      },
+      "rationale": "教材の正例。"
+    },
+    {
+      "id": "learning-feedback-cycle",
+      "input": "examples/06-feedback-cycle/example.fig.json",
+      "validation": "pass",
+      "rendering": {
+        "svg": "pass",
+        "mermaid": "pass",
+        "table": "pass"
+      },
+      "rationale": "教材の正例。"
+    },
+    {
+      "id": "reversibility-decision",
+      "input": "examples/07-decision-branch/example.fig.json",
+      "validation": "pass",
+      "rendering": {
+        "svg": "pass",
+        "mermaid": "pass",
+        "table": "pass"
+      },
+      "rationale": "教材の正例。"
+    },
+    {
+      "id": "bidirectional-understanding",
+      "input": "examples/08-bidirectional-interaction/example.fig.yaml",
+      "validation": "pass",
+      "rendering": {
+        "svg": "pass",
+        "mermaid": "pass",
+        "table": "pass"
+      },
+      "rationale": "教材の正例。"
+    },
+    {
+      "id": "artifact-transformation",
+      "input": "examples/09-artifact-transformation/example.fig.json",
+      "validation": "pass",
+      "rendering": {
+        "svg": "pass",
+        "mermaid": "pass",
+        "table": "pass"
+      },
+      "rationale": "入力の内容を保つ変容の正例。入力・活動・成果物を分ける。"
+    }
+  ]
+}

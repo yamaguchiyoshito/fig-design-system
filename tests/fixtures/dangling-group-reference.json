@@ -1,0 +1,44 @@
+{
+  "spec_version": "0.1.0",
+  "id": "fixture-baseline",
+  "title": "教材用の図",
+  "question": "何を表すか。",
+  "takeaway": "定義した関係を区別して読む。",
+  "alt": "教材用の要素と関係を示す図。",
+  "caption": "架空の教材モデル。実在の出来事や測定値ではない。",
+  "figure_number": 1,
+  "pattern": "dependency",
+  "representation": "conceptual",
+  "profile": "default",
+  "layout": {
+    "direction": "LR"
+  },
+  "epistemic": {
+    "claim": "definition",
+    "status": "not_applicable",
+    "sources": []
+  },
+  "nodes": [
+    {
+      "id": "first",
+      "label": "前提",
+      "kind": "concept",
+      "group": "missing-group"
+    },
+    {
+      "id": "second",
+      "label": "活動",
+      "kind": "activity"
+    }
+  ],
+  "relations": [
+    {
+      "id": "support",
+      "source": "first",
+      "target": "second",
+      "type": "enables",
+      "label": "可能にする"
+    }
+  ],
+  "sources": []
+}

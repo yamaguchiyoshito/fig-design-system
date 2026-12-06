@@ -1,0 +1,36 @@
+{
+  "version": "0.1.0",
+  "dataset_type": "constructed-pedagogical-inputs",
+  "tasks": [
+    {
+      "id": "EVAL-001",
+      "title": "記録手段の登場と知識の依存",
+      "prompt": "tasks/eval-001-knowledge-history.md",
+      "criteria": "criteria/eval-001.json"
+    },
+    {
+      "id": "EVAL-002",
+      "title": "比喩の数字を実測値にしない",
+      "prompt": "tasks/eval-002-anticipatory-joy.md",
+      "criteria": "criteria/eval-002.json"
+    },
+    {
+      "id": "EVAL-003",
+      "title": "可逆性の比較と条件",
+      "prompt": "tasks/eval-003-reversibility-comparison.md",
+      "criteria": "criteria/eval-003.json"
+    },
+    {
+      "id": "EVAL-004",
+      "title": "領域横断の知識利用",
+      "prompt": "tasks/eval-004-cross-domain-transfer.md",
+      "criteria": "criteria/eval-004.json"
+    },
+    {
+      "id": "EVAL-005",
+      "title": "工程の改善と全体の改善",
+      "prompt": "tasks/eval-005-productivity-scope.md",
+      "criteria": "criteria/eval-005.json"
+    }
+  ]
+}

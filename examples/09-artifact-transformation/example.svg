@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-artifact-transformation-title fig-artifact-transformation-desc" data-fig-id="artifact-transformation" data-spec-version="0.1.0" data-profile="default" width="720" preserveAspectRatio="xMinYMin meet" height="882" viewBox="0 0 720 882"><title id="fig-artifact-transformation-title">内容を保って記録の表記を整える</title><desc id="fig-artifact-transformation-desc">入力ファイルの記録を、表記を正規化する活動へ入力する。活動は正規化後の出力ファイルを生成する。記録の対象と値は保たれ、日付などの表記だけが統一される。入力ファイルは残る。
+入力と出力を別の成果物として示し、変換する活動と保持する内容を明記する。
+図の既定値：定義 / 検証対象外
+入力ファイル（元の表記） — 入力：元の記録を入力 — 記録の表記を正規化する。定義 / 検証対象外
+記録の表記を正規化する — 生成：表記を統一した記録を生成 — 出力ファイル（統一した表記）。定義 / 検証対象外</desc><rect width="100%" height="100%" fill="#FFFFFF" aria-hidden="true" /><text x="28" y="36.0" font-size="24" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="600" fill="#172B22"><tspan x="28" dy="0">FIG.09 — 内容を保って記録の表記を整える</tspan></text><text x="28" y="76.0" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">問い：同じ記録について、何を残し、何を変えるか。</tspan></text><g transform="translate(182.99,112.00) scale(1.3333333333333333)"><g id="fig-artifact-transformation-graph0" class="graph" transform="scale(1 1) rotate(0) translate(5.76 339.76)">
+<title>figure</title>
+
+<g id="fig-artifact-transformation-node-input-file" class="node">
+<title>input-file</title>
+<polygon fill="#f0f5f1" stroke="#315c47" stroke-width="1.12" points="198.5,-334 13.5,-334 13.5,-276 204.5,-276 204.5,-328 198.5,-334" />
+<polyline fill="none" stroke="#315c47" stroke-width="1.12" points="198.5,-334 198.5,-328 " />
+<polyline fill="none" stroke="#315c47" stroke-width="1.12" points="204.5,-328 198.5,-328 " />
+<text text-anchor="middle" x="109" y="-309.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">成果物</text>
+<text text-anchor="middle" x="109" y="-294.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">入力ファイル（元の表記）</text>
+</g>
+
+<g id="fig-artifact-transformation-node-normalize" class="node">
+<title>normalize</title>
+<path fill="#f0f5f1" stroke="#315c47" stroke-width="1.12" d="M185.5,-196C185.5,-196 32.5,-196 32.5,-196 26.5,-196 20.5,-190 20.5,-184 20.5,-184 20.5,-150 20.5,-150 20.5,-144 26.5,-138 32.5,-138 32.5,-138 185.5,-138 185.5,-138 191.5,-138 197.5,-144 197.5,-150 197.5,-150 197.5,-184 197.5,-184 197.5,-190 191.5,-196 185.5,-196" />
+<text text-anchor="middle" x="109" y="-171.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">活動</text>
+<text text-anchor="middle" x="109" y="-156.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">記録の表記を正規化する</text>
+</g>
+
+<g id="fig-artifact-transformation-relation-read-original" class="edge">
+<title>input-file-&gt;normalize</title>
+<path fill="none" stroke="#52675c" stroke-width="1.12" d="M109,-275.82C109,-255.12 109,-226.83 109,-204.42" />
+<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="105.4,-204.14 109.0,-196.14 112.6,-204.14" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="151.5" y="-239.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">入力</text>
+<text text-anchor="middle" x="151.5" y="-226.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">元の記録を入力</text>
+</g>
+
+<g id="fig-artifact-transformation-node-output-file" class="node">
+<title>output-file</title>
+<polygon fill="#f0f5f1" stroke="#315c47" stroke-width="1.12" points="212,-58 0,-58 0,0 218,0 218,-52 212,-58" />
+<polyline fill="none" stroke="#315c47" stroke-width="1.12" points="212,-58 212,-52 " />
+<polyline fill="none" stroke="#315c47" stroke-width="1.12" points="218,-52 212,-52 " />
+<text text-anchor="middle" x="109" y="-33.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">成果物</text>
+<text text-anchor="middle" x="109" y="-18.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">出力ファイル（統一した表記）</text>
+</g>
+
+<g id="fig-artifact-transformation-relation-write-normalized" class="edge">
+<title>normalize-&gt;output-file</title>
+<path fill="none" stroke="#52675c" stroke-width="1.12" d="M109,-137.82C109,-117.12 109,-88.83 109,-66.42" />
+<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="105.4,-66.14 109.0,-58.14 112.6,-66.14" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="181.5" y="-101.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">生成</text>
+<text text-anchor="middle" x="181.5" y="-88.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">表記を統一した記録を生成</text>
+</g>
+</g>
+</g><text x="28" y="590.6933333333333" font-size="18" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="600" fill="#172B22"><tspan x="28" dy="0">入力と出力を別の成果物として示し、変換する活動と保持する内容を明</tspan><tspan x="28" dy="27.0">記する。</tspan></text><text x="28" y="649.6933333333333" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">架空のファイル変換モデル。正規化は表記の統一だけを行い、内容の正しさや測</tspan><tspan x="28" dy="24.0">定値を保証する処理ではない。</tspan></text><text x="28" y="700.6933333333333" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">模式図。図の既定値：定義 / 検証対象外</tspan></text><text x="28" y="727.6933333333333" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：入力と出力は同じ対象・値を記録する別のファイルであり、異なるIDで区別</tspan><tspan x="28" dy="24.0">する。</tspan></text><text x="28" y="778.6933333333333" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：入力ファイルは残る。上書きによる消滅や、複数記録の統合はこのモデルに</tspan><tspan x="28" dy="24.0">含めない。</tspan></text><text x="28" y="829.6933333333333" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：変わるのは表記であり、内容の検証・補完・数量の変更ではない。</tspan></text></svg>

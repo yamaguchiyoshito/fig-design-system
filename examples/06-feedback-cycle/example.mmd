@@ -1,0 +1,14 @@
+%% FIG-IR 0.1.0: semantic fallback; shapes, colors and arrowhead styles differ from the SVG profile.
+%% Types and epistemic states are preserved explicitly in labels.
+flowchart TB
+  n_collect["活動 / 記録を集める"]
+  n_observations["成果物 / 観測メモ"]
+  n_reflect["活動 / 記録を振り返る"]
+  n_plan["成果物 / 次の探索方針"]
+  n_collect -->|"生成 / 観測メモを生成"| n_observations
+  n_observations -->|"入力 / 検討材料を入力"| n_reflect
+  n_reflect -->|"生成 / 方針を更新"| n_plan
+  n_plan -->|"入力 / 次の収集対象を入力"| n_collect
+  fig_note["注記：記録を次の探索に戻す循環 / 問い：得られた記録を、次の収集方針にどう戻すか。 / 活動と成果物を区別すると、何が循環するかを追える。 / 模式図 / 図の既定値：定義 / 検証対象外 / 探索を更新する教材モデル。矢印は反復時の入力・出力を表し、生産性の向上を保証しない。 / 図形と矢じりは簡略表現。種類はラベルで読む。"]
+  extra_note_0["注：v0.1 の自動配置は時計回りを保証しない。読み順は矢印と動詞ラベルで示す。"]
+  extra_note_1["注：ノードの大小を「学習効果」や「成長量」として扱わない。"]

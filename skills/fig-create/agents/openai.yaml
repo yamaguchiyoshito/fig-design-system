@@ -1,0 +1,4 @@
+interface:
+  display_name: "FIG Design System"
+  short_description: "図解の意味・根拠・形・線・色を統一し、SVGと参照資料を作成する"
+  default_prompt: "Use $fig-create to create a Japanese figure with semantic rules, evidence labels, and a caption."

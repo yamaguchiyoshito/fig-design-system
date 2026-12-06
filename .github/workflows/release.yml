@@ -1,0 +1,31 @@
+name: Publish release
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Build and validate release
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y graphviz pandoc fonts-noto-cjk
+          python -m pip install -r requirements.txt
+          python scripts/check.py
+          python -m unittest discover -s tests -v
+          python scripts/build.py --all
+          python scripts/check.py --site
+          python scripts/verify_bundle.py
+      - name: Publish immutable versioned artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          FIG_VERSION="$(cat VERSION)"
+          gh release create "v${FIG_VERSION}" dist/fig-reference.md dist/fig-create.skill.zip dist/manifest.json dist/SHA256SUMS --target "${GITHUB_SHA}" --title "FIG Design System v${FIG_VERSION}" --notes-file CHANGELOG.md

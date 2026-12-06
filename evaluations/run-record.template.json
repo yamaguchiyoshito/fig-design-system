@@ -1,0 +1,46 @@
+{
+  "record_version": "0.1.0",
+  "task_id": "EVAL-001",
+  "run_id": null,
+  "started_at": null,
+  "spec_version": "0.1.0",
+  "spec_commit": null,
+  "model": {
+    "product": null,
+    "model_name": null,
+    "version": null,
+    "tools": []
+  },
+  "input_prompt_sha256": null,
+  "provided_reference_files": [],
+  "generation": {
+    "status": "not_run",
+    "attempt": 1,
+    "parent_run_id": null,
+    "duration_seconds": null,
+    "artifacts": []
+  },
+  "validation": {
+    "status": "not_run",
+    "command": null,
+    "exit_code": null,
+    "log": null
+  },
+  "visual_review": {
+    "status": "not_run",
+    "reviewer": null,
+    "viewport": null,
+    "notes": []
+  },
+  "rubric": {
+    "semantic_fidelity": "not_assessed",
+    "epistemic_honesty": "not_assessed",
+    "readability": "not_assessed",
+    "portability": "not_assessed",
+    "reproducibility": "not_assessed"
+  },
+  "task_criteria_results": [],
+  "overall": "not_run",
+  "reviewer": null,
+  "notes": []
+}

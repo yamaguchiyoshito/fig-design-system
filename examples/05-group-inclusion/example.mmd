@@ -1,0 +1,17 @@
+%% FIG-IR 0.1.0: semantic fallback; shapes, colors and arrowhead styles differ from the SVG profile.
+%% Types and epistemic states are preserved explicitly in labels.
+flowchart TB
+  subgraph g_system["領域：情報基盤"]
+    subgraph g_records["領域：記録群"]
+      n_notes["成果物 / 観測メモ"]
+      n_summary["成果物 / 集計表"]
+    end
+    subgraph g_analysis["領域：分析領域"]
+      n_interpret["活動 / 記録を解釈する"]
+    end
+  end
+  n_notes -->|"入力 / 記録を入力"| n_interpret
+  n_summary -->|"入力 / 集計結果を入力"| n_interpret
+  fig_note["注記：所属と包含を面で示す / 問い：要素がどの集合に属し、集合が何を含むか。 / 所属は囲い込みで示し、データ利用の矢印とは分ける。 / 模式図 / 図の既定値：定義 / 検証対象外 / 架空の情報基盤の構造。領域の面積・位置・距離は規模や重要度を表さない。 / 図形と矢じりは簡略表現。種類はラベルで読む。"]
+  extra_note_0["注：親集合の包含は groups.parent で定義し、包含を原因の矢印に置換しない。"]
+  extra_note_1["注：情報基盤の境界は分類の境界であり、物理的なネットワーク境界を意味しない。"]

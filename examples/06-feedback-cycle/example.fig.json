@@ -1,0 +1,78 @@
+{
+  "spec_version": "0.1.0",
+  "id": "learning-feedback-cycle",
+  "title": "記録を次の探索に戻す循環",
+  "question": "得られた記録を、次の収集方針にどう戻すか。",
+  "takeaway": "活動と成果物を区別すると、何が循環するかを追える。",
+  "alt": "記録を集める活動が観測メモを生み、振り返る活動がそれを入力として次の探索方針を生み、その方針が再び記録を集める活動へ入る。",
+  "caption": "探索を更新する教材モデル。矢印は反復時の入力・出力を表し、生産性の向上を保証しない。",
+  "figure_number": 6,
+  "pattern": "cycle",
+  "representation": "conceptual",
+  "profile": "default",
+  "layout": {
+    "direction": "TB"
+  },
+  "epistemic": {
+    "claim": "definition",
+    "status": "not_applicable",
+    "sources": []
+  },
+  "nodes": [
+    {
+      "id": "collect",
+      "label": "記録を集める",
+      "kind": "activity"
+    },
+    {
+      "id": "observations",
+      "label": "観測メモ",
+      "kind": "artifact"
+    },
+    {
+      "id": "reflect",
+      "label": "記録を振り返る",
+      "kind": "activity"
+    },
+    {
+      "id": "plan",
+      "label": "次の探索方針",
+      "kind": "artifact"
+    }
+  ],
+  "relations": [
+    {
+      "id": "record-output",
+      "source": "collect",
+      "target": "observations",
+      "type": "produces",
+      "label": "観測メモを生成"
+    },
+    {
+      "id": "record-input",
+      "source": "observations",
+      "target": "reflect",
+      "type": "input",
+      "label": "検討材料を入力"
+    },
+    {
+      "id": "plan-output",
+      "source": "reflect",
+      "target": "plan",
+      "type": "produces",
+      "label": "方針を更新"
+    },
+    {
+      "id": "plan-input",
+      "source": "plan",
+      "target": "collect",
+      "type": "input",
+      "label": "次の収集対象を入力"
+    }
+  ],
+  "sources": [],
+  "notes": [
+    "v0.1 の自動配置は時計回りを保証しない。読み順は矢印と動詞ラベルで示す。",
+    "ノードの大小を「学習効果」や「成長量」として扱わない。"
+  ]
+}

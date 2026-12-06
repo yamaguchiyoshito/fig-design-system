@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-knowledge-transfer-title fig-knowledge-transfer-desc" data-fig-id="knowledge-transfer" data-spec-version="0.1.0" data-profile="editorial" width="720" preserveAspectRatio="xMinYMin meet" height="915" viewBox="0 0 720 915"><title id="fig-knowledge-transfer-title">異なる領域への解法の転用</title><desc id="fig-knowledge-transfer-desc">数理領域の理論モデルが探索手順を支え、その探索手順と移動領域の経路モデルを経路計画へ入力する。
+理論的な前提・入力・転用は、それぞれ異なる関係である。
+図の既定値：定義 / 検証対象外
+接続関係の理論モデル — 成立条件：理論的な前提を提供 — 経路を探索する手順。定義 / 検証対象外
+経路を探索する手順 — 転用：解法を転用 — 経路を計画する。定義 / 検証対象外
+道路の接続モデル — 入力：探索対象を入力 — 経路を計画する。定義 / 検証対象外</desc><rect width="100%" height="100%" fill="#FAF9F5" aria-hidden="true" /><text x="28" y="36.0" font-size="26" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="600" fill="#172B22"><tspan x="28" dy="0">FIG.01 — 異なる領域への解法の転用</tspan></text><text x="28" y="79.0" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">問い：ある領域の解法を別の領域の活動にどう使うか。</tspan></text><g transform="translate(92.32,115.00) scale(1.3333333333333333)"><g id="fig-knowledge-transfer-graph0" class="graph" transform="scale(1 1) rotate(0) translate(5.76 438.76)">
+<title>figure</title>
+<g id="fig-knowledge-transfer-group-mathematical-domain" class="cluster">
+<title>cluster_mathematical-domain</title>
+<polygon fill="#f6f6ef" stroke="#52675c" stroke-width="0.94" points="8,-154 8,-425 204,-425 204,-154 8,-154" />
+<text text-anchor="middle" x="106" y="-411.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">領域：数理の領域</text>
+</g>
+<g id="fig-knowledge-transfer-group-mobility-domain" class="cluster">
+<title>cluster_mobility-domain</title>
+<polygon fill="#f6f6ef" stroke="#52675c" stroke-width="0.94" points="212,-8 212,-265 382,-265 382,-8 212,-8" />
+<text text-anchor="middle" x="297" y="-251.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">領域：移動の領域</text>
+</g>
+
+<g id="fig-knowledge-transfer-node-theory" class="node">
+<title>theory</title>
+<polygon fill="#f0f2ea" stroke="#315c47" stroke-width="0.94" points="189,-389 23,-389 23,-329 189,-329 189,-389" />
+<text text-anchor="middle" x="106" y="-363.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">概念</text>
+<text text-anchor="middle" x="106" y="-348.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">接続関係の理論モデル</text>
+</g>
+
+<g id="fig-knowledge-transfer-node-algorithm" class="node">
+<title>algorithm</title>
+<polygon fill="#f0f2ea" stroke="#315c47" stroke-width="0.94" points="182,-229 30,-229 30,-169 182,-169 182,-229" />
+<text text-anchor="middle" x="106" y="-203.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">概念</text>
+<text text-anchor="middle" x="106" y="-188.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">経路を探索する手順</text>
+</g>
+
+<g id="fig-knowledge-transfer-relation-theory-support" class="edge">
+<title>theory-&gt;algorithm</title>
+<path fill="none" stroke="#52675c" stroke-width="0.94" d="M106,-328.65C106,-302.93 106,-265.41 106,-237.51" />
+<polyline fill="none" stroke="#52675c" stroke-width="0.94" points="109.6,-237.19 106.0,-229.19 102.4,-237.19" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="160.5" y="-289.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">成立条件</text>
+<text text-anchor="middle" x="160.5" y="-276.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">理論的な前提を提供</text>
+</g>
+
+<g id="fig-knowledge-transfer-node-planning" class="node">
+<title>planning</title>
+<path fill="#f0f2ea" stroke="#315c47" stroke-width="0.94" d="M340.5,-83C340.5,-83 239.5,-83 239.5,-83 233.5,-83 227.5,-77 227.5,-71 227.5,-71 227.5,-35 227.5,-35 227.5,-29 233.5,-23 239.5,-23 239.5,-23 340.5,-23 340.5,-23 346.5,-23 352.5,-29 352.5,-35 352.5,-35 352.5,-71 352.5,-71 352.5,-77 346.5,-83 340.5,-83" />
+<text text-anchor="middle" x="290" y="-57.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">活動</text>
+<text text-anchor="middle" x="290" y="-42.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">経路を計画する</text>
+</g>
+
+<g id="fig-knowledge-transfer-relation-method-transfer" class="edge">
+<title>algorithm-&gt;planning</title>
+<path fill="none" stroke="#52675c" stroke-width="0.94" d="M143.24,-168.86C173.04,-145.54 214.9,-112.78 246.29,-88.21" />
+<polyline fill="none" stroke="#52675c" stroke-width="0.94" points="244.3,-85.19 252.82,-83.1 248.74,-90.86" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="244.5" y="-129.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">転用</text>
+<text text-anchor="middle" x="244.5" y="-116.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">解法を転用</text>
+</g>
+
+<g id="fig-knowledge-transfer-node-road-model" class="node">
+<title>road-model</title>
+<polygon fill="#f0f2ea" stroke="#315c47" stroke-width="0.94" points="366.5,-229 227.5,-229 227.5,-169 366.5,-169 366.5,-229" />
+<text text-anchor="middle" x="297" y="-203.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">概念</text>
+<text text-anchor="middle" x="297" y="-188.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">道路の接続モデル</text>
+</g>
+
+<g id="fig-knowledge-transfer-relation-model-input" class="edge">
+<title>road-model-&gt;planning</title>
+<path fill="none" stroke="#52675c" stroke-width="0.94" d="M295.58,-168.86C294.5,-146.51 292.99,-115.5 291.81,-91.33" />
+<polyline fill="none" stroke="#52675c" stroke-width="0.94" points="295.4,-90.91 291.41,-83.1 288.21,-91.26" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="336.5" y="-129.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">入力</text>
+<text text-anchor="middle" x="336.5" y="-116.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">探索対象を入力</text>
+</g>
+</g>
+</g><text x="28" y="725.6933333333333" font-size="18" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="600" fill="#172B22"><tspan x="28" dy="0">理論的な前提・入力・転用は、それぞれ異なる関係である。</tspan></text><text x="28" y="757.6933333333333" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">領域を横断する知識の利用を示す教材モデル。発明史や直接的な歴史因果は示さ</tspan><tspan x="28" dy="24.0">ない。</tspan></text><text x="28" y="808.6933333333333" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">模式図。図の既定値：定義 / 検証対象外</tspan></text><text x="28" y="835.6933333333333" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：領域の囲い込みは所属を表す。囲いの面積は領域の規模を表さない。</tspan></text><text x="28" y="862.6933333333333" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：依存の矢印は前提から、その前提で可能になる対象へ向く。</tspan></text></svg>

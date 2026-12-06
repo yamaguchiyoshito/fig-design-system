@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-bidirectional-understanding-title fig-bidirectional-understanding-desc" data-fig-id="bidirectional-understanding" data-spec-version="0.1.0" data-profile="vivia" width="834" preserveAspectRatio="xMinYMin meet" height="483" viewBox="0 0 834 483"><title id="fig-bidirectional-understanding-title">相互作用の方向を明示する</title><desc id="fig-bidirectional-understanding-desc">作成者は説明資料を作り、確認者はその資料を読む。作成者と確認者は、互いに意図と解釈を確認する。
+双方向は双方からの作用を意味し、作用の強さが等しいことは意味しない。
+図の既定値：定義 / 検証対象外
+作成者 — 生成：資料を作成 — 説明資料。定義 / 検証対象外
+説明資料 — 入力：説明を提示 — 確認者。定義 / 検証対象外
+作成者 — 相互作用：意図と解釈を相互に確認 — 確認者。定義 / 検証対象外</desc><rect width="100%" height="100%" fill="#FFFFFF" aria-hidden="true" /><text x="28" y="36.0" font-size="24" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="600" fill="#172B22"><tspan x="28" dy="0">FIG.08 — 相互作用の方向を明示する</tspan></text><text x="28" y="76.0" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">問い：一方的な伝達と、互いに確認する行為をどう区別するか。</tspan></text><g transform="translate(28.11,112.00) scale(1.3333333333333333)"><g id="fig-bidirectional-understanding-graph0" class="graph" transform="scale(1 1) rotate(0) translate(5.76 134.76)">
+<title>figure</title>
+
+<g id="fig-bidirectional-understanding-node-author" class="node">
+<title>author</title>
+<ellipse fill="#f2f5ef" stroke="#365541" stroke-width="1.12" cx="50.2" cy="-75" rx="50.41" ry="42.35" />
+<text text-anchor="middle" x="50.2" y="-79.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">個体</text>
+<text text-anchor="middle" x="50.2" y="-64.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">作成者</text>
+</g>
+
+<g id="fig-bidirectional-understanding-node-reader" class="node">
+<title>reader</title>
+<ellipse fill="#f2f5ef" stroke="#365541" stroke-width="1.12" cx="521.61" cy="-75" rx="50.41" ry="42.35" />
+<text text-anchor="middle" x="521.61" y="-79.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">個体</text>
+<text text-anchor="middle" x="521.61" y="-64.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">確認者</text>
+</g>
+
+<g id="fig-bidirectional-understanding-relation-mutual-check" class="edge">
+<title>author-&gt;reader</title>
+<path fill="none" stroke="#52675c" stroke-width="1.12" d="M106.67,-88.58C114.27,-90 122,-91.2 129.41,-92 267.72,-106.86 304.09,-106.86 442.41,-92 449.82,-91.2 457.55,-90 465.15,-88.58" />
+<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="105.66,-92.05 98.5,-86.98 107.04,-84.99" stroke-linejoin="round" stroke-linecap="round" /><polyline fill="none" stroke="#52675c" stroke-width="1.12" points="466.16,-92.05 473.32,-86.98 464.78,-84.99" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="285.91" y="-119.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">相互作用</text>
+<text text-anchor="middle" x="285.91" y="-106.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">意図と解釈を相互に確認</text>
+</g>
+
+<g id="fig-bidirectional-understanding-node-document" class="node">
+<title>document</title>
+<polygon fill="#f2f5ef" stroke="#365541" stroke-width="1.12" points="322.41,-60 243.41,-60 243.41,0 328.41,0 328.41,-54 322.41,-60" />
+<polyline fill="none" stroke="#365541" stroke-width="1.12" points="322.41,-60 322.41,-54 " />
+<polyline fill="none" stroke="#365541" stroke-width="1.12" points="328.41,-54 322.41,-54 " />
+<text text-anchor="middle" x="285.91" y="-34.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">成果物</text>
+<text text-anchor="middle" x="285.91" y="-19.2" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="13.50" fill="#172b22">説明資料</text>
+</g>
+
+<g id="fig-bidirectional-understanding-relation-create-document" class="edge">
+<title>author-&gt;document</title>
+<path fill="none" stroke="#52675c" stroke-width="1.12" d="M99.34,-65.73C138.97,-58.1 194.95,-47.32 235.04,-39.6" />
+<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="235.92,-43.1 243.09,-38.05 234.56,-36.03" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="159.91" y="-75.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">生成</text>
+<text text-anchor="middle" x="159.91" y="-62.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">資料を作成</text>
+</g>
+
+<g id="fig-bidirectional-understanding-relation-read-document" class="edge">
+<title>document-&gt;reader</title>
+<path fill="none" stroke="#52675c" stroke-width="1.12" d="M328.42,-37.99C366.25,-45.28 422.45,-56.1 464.31,-64.16" />
+<polyline fill="none" stroke="#52675c" stroke-width="1.12" points="463.68,-67.7 472.22,-65.68 465.05,-60.63" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="411.91" y="-75.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">入力</text>
+<text text-anchor="middle" x="411.91" y="-62.4" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="12.00" fill="#172b22">説明を提示</text>
+</g>
+</g>
+</g><text x="28" y="317.36" font-size="18" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="600" fill="#172B22"><tspan x="28" dy="0">双方向は双方からの作用を意味し、作用の強さが等しいことは意味しない。</tspan></text><text x="28" y="349.36" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">共同制作の教材モデル。図上の距離は関係の親密さや合意の強さを表さない。</tspan></text><text x="28" y="376.36" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">模式図。図の既定値：定義 / 検証対象外</tspan></text><text x="28" y="403.36" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：interacts の双方向記号を、賛成・同意・対等性の証拠として読まない。</tspan></text><text x="28" y="430.36" font-size="16" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：色は強調に使い、相互理解の確度を表す数値の代用にしない。</tspan></text></svg>

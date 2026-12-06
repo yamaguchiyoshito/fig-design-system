@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="fig-reversibility-decision-title fig-reversibility-decision-desc" data-fig-id="reversibility-decision" data-spec-version="0.1.0" data-profile="presentation" width="720" preserveAspectRatio="xMinYMin meet" height="1094" viewBox="0 0 720 1094"><title id="fig-reversibility-decision-title">戻す費用で進め方を分ける</title><desc id="fig-reversibility-decision-desc">許容する復元費用を入力し、復元費用がその範囲内かを判断する。はいなら小さく試行し、いいえなら事前検証を進める。
+判断の基準を示してから、分岐条件を線に書く。
+図の既定値：定義 / 検証対象外
+許容する復元費用 — 入力：判断基準を入力 — 復元費用は許容範囲内か。定義 / 検証対象外
+復元費用は許容範囲内か — 成立条件：はい：試行へ進める — 小さく試行する。定義 / 検証対象外
+復元費用は許容範囲内か — 成立条件：いいえ：検証へ進める — 事前検証を進める。定義 / 検証対象外</desc><rect width="100%" height="100%" fill="#FFFFFF" aria-hidden="true" /><text x="28" y="36.0" font-size="32" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="600" fill="#172B22"><tspan x="28" dy="0">FIG.07 — 戻す費用で進め方を分ける</tspan></text><text x="28" y="88.0" font-size="20" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">問い：復元費用の許容範囲に応じて、どの活動へ進むか。</tspan></text><g transform="translate(38.99,130.00) scale(1.3333333333333333)"><g id="fig-reversibility-decision-graph0" class="graph" transform="scale(1 1) rotate(0) translate(5.76 509.76)">
+<title>figure</title>
+
+<g id="fig-reversibility-decision-node-tolerance" class="node">
+<title>tolerance</title>
+<polygon fill="#f0f5f1" stroke="#315c47" stroke-width="1.5" points="325.5,-504 144.5,-504 144.5,-428 325.5,-428 325.5,-504" />
+<text text-anchor="middle" x="235" y="-471.6" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="18.00" fill="#172b22">概念</text>
+<text text-anchor="middle" x="235" y="-451.6" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="18.00" fill="#172b22">許容する復元費用</text>
+</g>
+
+<g id="fig-reversibility-decision-node-judgement" class="node">
+<title>judgement</title>
+<polygon fill="#f0f5f1" stroke="#315c47" stroke-width="1.5" points="235,-328 0,-252 235,-176 470,-252 235,-328" />
+<text text-anchor="middle" x="235" y="-257.6" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="18.00" fill="#172b22">判断</text>
+<text text-anchor="middle" x="235" y="-237.6" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="18.00" fill="#172b22">復元費用は許容範囲内か</text>
+</g>
+
+<g id="fig-reversibility-decision-relation-threshold-input" class="edge">
+<title>tolerance-&gt;judgement</title>
+<path fill="none" stroke="#52675c" stroke-width="1.5" d="M235,-427.59C235,-402.38 235,-368.11 235,-336.6" />
+<polyline fill="none" stroke="#52675c" stroke-width="1.5" points="231.4,-336.23 235.0,-328.23 238.6,-336.23" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="288" y="-383" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="15.00" fill="#172b22">入力</text>
+<text text-anchor="middle" x="288" y="-366" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="15.00" fill="#172b22">判断基準を入力</text>
+</g>
+
+<g id="fig-reversibility-decision-node-trial" class="node">
+<title>trial</title>
+<path fill="#f0f5f1" stroke="#315c47" stroke-width="1.5" d="M200.5,-76C200.5,-76 61.5,-76 61.5,-76 55.5,-76 49.5,-70 49.5,-64 49.5,-64 49.5,-12 49.5,-12 49.5,-6 55.5,0 61.5,0 61.5,0 200.5,0 200.5,0 206.5,0 212.5,-6 212.5,-12 212.5,-12 212.5,-64 212.5,-64 212.5,-70 206.5,-76 200.5,-76" />
+<text text-anchor="middle" x="131" y="-43.6" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="18.00" fill="#172b22">活動</text>
+<text text-anchor="middle" x="131" y="-23.6" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="18.00" fill="#172b22">小さく試行する</text>
+</g>
+
+<g id="fig-reversibility-decision-relation-yes-branch" class="edge">
+<title>judgement-&gt;trial</title>
+<path fill="none" stroke="#52675c" stroke-width="1.5" d="M186.71,-191.43C176.1,-176.29 165.74,-159.59 158,-143 149.37,-124.51 143.19,-102.84 138.93,-84.07" />
+<polyline fill="none" stroke="#52675c" stroke-width="1.5" points="142.45,-83.28 137.23,-76.23 135.41,-84.81" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="226" y="-131" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="15.00" fill="#172b22">成立条件</text>
+<text text-anchor="middle" x="226" y="-114" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="15.00" fill="#172b22">はい：試行へ進める</text>
+</g>
+
+<g id="fig-reversibility-decision-node-review" class="node">
+<title>review</title>
+<path fill="#f0f5f1" stroke="#315c47" stroke-width="1.5" d="M417.5,-76C417.5,-76 260.5,-76 260.5,-76 254.5,-76 248.5,-70 248.5,-64 248.5,-64 248.5,-12 248.5,-12 248.5,-6 254.5,0 260.5,0 260.5,0 417.5,0 417.5,0 423.5,0 429.5,-6 429.5,-12 429.5,-12 429.5,-64 429.5,-64 429.5,-70 423.5,-76 417.5,-76" />
+<text text-anchor="middle" x="339" y="-43.6" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="18.00" fill="#172b22">活動</text>
+<text text-anchor="middle" x="339" y="-23.6" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="18.00" fill="#172b22">事前検証を進める</text>
+</g>
+
+<g id="fig-reversibility-decision-relation-no-branch" class="edge">
+<title>judgement-&gt;review</title>
+<path fill="none" stroke="#52675c" stroke-width="1.5" d="M274.38,-188.59C282.98,-173.89 291.68,-158.1 299,-143 308.15,-124.11 316.73,-102.55 323.58,-83.98" />
+<polyline fill="none" stroke="#52675c" stroke-width="1.5" points="327.05,-84.97 326.4,-76.22 320.28,-82.5" stroke-linejoin="round" stroke-linecap="round" /><text text-anchor="middle" x="388.5" y="-131" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="15.00" fill="#172b22">成立条件</text>
+<text text-anchor="middle" x="388.5" y="-114" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-size="15.00" fill="#172b22">いいえ：検証へ進める</text>
+</g>
+</g>
+</g><text x="28" y="835.3599999999999" font-size="24" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="600" fill="#172B22"><tspan x="28" dy="0">判断の基準を示してから、分岐条件を線に書く。</tspan></text><text x="28" y="876.3599999999999" font-size="20" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">意思決定手順の教材モデル。復元費用の閾値は利用者が定め、実</tspan><tspan x="28" dy="30.0">在の企業の規定や万能の判断基準は示さない。</tspan></text><text x="28" y="939.3599999999999" font-size="20" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">模式図。図の既定値：定義 / 検証対象外</tspan></text><text x="28" y="972.3599999999999" font-size="20" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：期間、金額、成功率について架空の数値を置かない。</tspan></text><text x="28" y="1005.3599999999999" font-size="20" font-family="Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif" font-weight="400" fill="#4C6257"><tspan x="28" dy="0">注：決定後に戻せるかだけで全判断を行えるとは主張しない。安</tspan><tspan x="28" dy="30.0">全・法令などの制約は、この小さな教材モデルの範囲外である。</tspan></text></svg>

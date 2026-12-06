@@ -1,0 +1,95 @@
+{
+  "version": "0.1.0",
+  "colors": {
+    "ink": "#172B22",
+    "muted": "#4C6257",
+    "background": "#FFFFFF",
+    "line": "#52675C",
+    "primary": "#315C47",
+    "secondary": "#315C83",
+    "accent": "#866122",
+    "danger": "#9F3B32",
+    "node_fill": "#F0F5F1",
+    "group_fill": "#F8FAF8"
+  },
+  "typography": {
+    "font_family": "Noto Sans CJK JP, Noto Sans JP, Hiragino Kaku Gothic ProN, Yu Gothic, sans-serif",
+    "font_size": 18,
+    "label_size": 16,
+    "title_size": 24,
+    "caption_size": 16
+  },
+  "spacing": {
+    "node_padding": 18,
+    "rank_gap": 70,
+    "node_gap": 36
+  },
+  "geometry": {
+    "stroke_width": 1.5,
+    "corner_radius": 10
+  },
+  "profiles": {
+    "default": {},
+    "editorial": {
+      "colors": {
+        "background": "#FAF9F5",
+        "node_fill": "#F0F2EA",
+        "group_fill": "#F6F6EF"
+      },
+      "typography": {
+        "title_size": 26
+      },
+      "spacing": {
+        "node_padding": 20,
+        "rank_gap": 80,
+        "node_gap": 40
+      },
+      "geometry": {
+        "stroke_width": 1.25,
+        "corner_radius": 8
+      }
+    },
+    "presentation": {
+      "typography": {
+        "font_size": 24,
+        "label_size": 20,
+        "title_size": 32,
+        "caption_size": 20
+      },
+      "spacing": {
+        "node_padding": 24,
+        "rank_gap": 88,
+        "node_gap": 48
+      },
+      "geometry": {
+        "stroke_width": 2,
+        "corner_radius": 12
+      }
+    },
+    "vivia": {
+      "colors": {
+        "primary": "#365541",
+        "node_fill": "#F2F5EF",
+        "group_fill": "#FAFBF8"
+      },
+      "spacing": {
+        "node_padding": 20,
+        "rank_gap": 76,
+        "node_gap": 40
+      }
+    },
+    "inline-chat": {
+      "typography": {
+        "font_size": 18,
+        "label_size": 16,
+        "title_size": 22,
+        "caption_size": 16
+      },
+      "spacing": {
+        "node_padding": 16,
+        "rank_gap": 64,
+        "node_gap": 32
+      }
+    }
+  }
+}

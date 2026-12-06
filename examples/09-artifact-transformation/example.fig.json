@@ -1,0 +1,60 @@
+{
+  "spec_version": "0.1.0",
+  "id": "artifact-transformation",
+  "title": "内容を保って記録の表記を整える",
+  "question": "同じ記録について、何を残し、何を変えるか。",
+  "takeaway": "入力と出力を別の成果物として示し、変換する活動と保持する内容を明記する。",
+  "alt": "入力ファイルの記録を、表記を正規化する活動へ入力する。活動は正規化後の出力ファイルを生成する。記録の対象と値は保たれ、日付などの表記だけが統一される。入力ファイルは残る。",
+  "caption": "架空のファイル変換モデル。正規化は表記の統一だけを行い、内容の正しさや測定値を保証する処理ではない。",
+  "figure_number": 9,
+  "pattern": "transformation",
+  "representation": "conceptual",
+  "profile": "default",
+  "layout": {
+    "direction": "TB"
+  },
+  "epistemic": {
+    "claim": "definition",
+    "status": "not_applicable",
+    "sources": []
+  },
+  "nodes": [
+    {
+      "id": "input-file",
+      "label": "入力ファイル（元の表記）",
+      "kind": "artifact"
+    },
+    {
+      "id": "normalize",
+      "label": "記録の表記を正規化する",
+      "kind": "activity"
+    },
+    {
+      "id": "output-file",
+      "label": "出力ファイル（統一した表記）",
+      "kind": "artifact"
+    }
+  ],
+  "relations": [
+    {
+      "id": "read-original",
+      "source": "input-file",
+      "target": "normalize",
+      "type": "input",
+      "label": "元の記録を入力"
+    },
+    {
+      "id": "write-normalized",
+      "source": "normalize",
+      "target": "output-file",
+      "type": "produces",
+      "label": "表記を統一した記録を生成"
+    }
+  ],
+  "sources": [],
+  "notes": [
+    "入力と出力は同じ対象・値を記録する別のファイルであり、異なるIDで区別する。",
+    "入力ファイルは残る。上書きによる消滅や、複数記録の統合はこのモデルに含めない。",
+    "変わるのは表記であり、内容の検証・補完・数量の変更ではない。"
+  ]
+}

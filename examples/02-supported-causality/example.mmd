@@ -1,0 +1,12 @@
+%% FIG-IR 0.1.0: semantic fallback; shapes, colors and arrowhead styles differ from the SVG profile.
+%% Types and epistemic states are preserved explicitly in labels.
+flowchart LR
+  n_conditions["概念 / 正常な電源・回路という固定条件"]
+  n_switch["活動 / スイッチを閉じる"]
+  n_light["事象 / ランプが点灯する"]
+  n_conditions -->|"成立条件 / 点灯を可能にする"| n_light
+  n_switch -->|"因果 / 固定条件の下で点灯を生じさせる"| n_light
+  fig_note["注記：条件を固定した模型内の因果 / 問い：根拠のある因果の主張を、何と一緒に表示するか。 / 因果を主張する線には、作用の内容と参照した根拠を対応させる。 / 模式図 / 図の既定値：観測・記録 / 根拠あり / 出典 model-log / 架空の理想化実験。supported は教材の入力条件との対応であり、現実の実験結果の検証済みを意味しない。 / 図形と矢じりは簡略表現。種類はラベルで読む。"]
+  source_note_0["出典 model-log：教材用の理想化実験の定義 / 実在の実験報告ではない。他条件を固定し、回路の閉鎖だけを操作すると点灯が生じる模型を教材の前提として定義した。"]
+  extra_note_0["注：この入力の事実性は教材の設定内に限る。実務で同じ supported を付けるには、実際の根拠資料を登録する。"]
+  extra_note_1["注：この図だけから、すべての電気回路で同じ結果が生じるとは一般化しない。"]

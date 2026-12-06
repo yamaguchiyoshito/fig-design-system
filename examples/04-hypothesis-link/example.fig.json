@@ -1,0 +1,61 @@
+{
+  "spec_version": "0.1.0",
+  "id": "hypothesis-between-observations",
+  "title": "観測された出来事と仮説の関係",
+  "question": "出来事が記録されていても、その間の因果まで確認できるか。",
+  "takeaway": "ノードの根拠と、関係線の根拠を独立して扱う。",
+  "alt": "架空の記録では説明資料の配布と質問件数の減少が確認されている。配布によって理解が進んだという因果の説明は未検証の仮説として線に付ける。",
+  "caption": "出来事は教材の記録内で確認され、因果の線は仮説・未確認。実在の調査結果ではない。",
+  "figure_number": 4,
+  "pattern": "causality",
+  "representation": "conceptual",
+  "profile": "default",
+  "layout": {
+    "direction": "LR"
+  },
+  "epistemic": {
+    "claim": "observation",
+    "status": "supported",
+    "sources": [
+      "fictional-diary"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "distribution",
+      "label": "説明資料を配布した",
+      "kind": "event"
+    },
+    {
+      "id": "fewer-questions",
+      "label": "質問件数が減った",
+      "kind": "event"
+    }
+  ],
+  "relations": [
+    {
+      "id": "unverified-explanation",
+      "source": "distribution",
+      "target": "fewer-questions",
+      "type": "causes",
+      "label": "理解が進み減少した可能性（仮説）",
+      "epistemic": {
+        "claim": "hypothesis",
+        "status": "unverified",
+        "sources": []
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "fictional-diary",
+      "title": "架空のチーム記録",
+      "note": "教材の入力として「資料を配布した」「その後の質問件数が減った」の二点だけを定義。人数、件数、期間、対照群は設定していない。"
+    }
+  ],
+  "notes": [
+    "質問の減少には作業量の減少など別の説明もあり得る。図はそれらを排除していない。",
+    "関係線の epistemic を上書きした場合、図全体の sources は自動では継承しない。",
+    "根拠があるノード同士を結んでも、関係の根拠が自動的に得られるわけではない。"
+  ]
+}
